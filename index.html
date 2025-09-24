@@ -62,6 +62,13 @@
       document.getElementById('texto').style.display = 'block';
       escribir();
     }, { once: true });
+
+    // Pausar la canción en el segundo 70
+    document.getElementById('musica').addEventListener('timeupdate', function() {
+      if (this.currentTime >= 72) { // Cambia 70 por el segundo que desees
+        this.pause();
+      }
+    });
   </script>
 </body>
 </html>
